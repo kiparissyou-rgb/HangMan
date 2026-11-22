@@ -5,7 +5,6 @@ import java.nio.file.Paths;
 import java.util.*;
 
 public class HangMan {
-//нужно добавить на ГитХаб!!!!! :))
     public static void main(String[] args) {
         printHello();
         checkVictory(gameProcess());
